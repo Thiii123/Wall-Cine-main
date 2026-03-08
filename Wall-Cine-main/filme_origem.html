@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="favorite.css"> 
+</head>
+<body>
+
+    <div class="content-detail">
+        <h1>A Origem</h1>
+        
+        <p>ID: M001</p> 
+
+        <button 
+            id="favorite-button-M001" 
+            data-content-id="M001" 
+            onclick="toggleFavorite(this)"
+            class="favorite-button"
+        >
+            <span id="heart-icon-M001" class="heart-icon">🤍</span> Adicionar aos Favoritos
+        </button>
+        
+        <p>Descrição do filme A Origem...</p>
+        
+        <a href="favoritos.html">Ver meus favoritos</a>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="favorite_logic.js"></script> 
+</body>
+</html>

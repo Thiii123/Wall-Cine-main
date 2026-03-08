@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>᭙all 𝒞ine</title>
+    <link rel="stylesheet" href="../favorite.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+ <div id="loader-overlay" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-gray-900 bg-opacity-95 transition-opacity duration-500">
+        
+        <!-- O Spinner (anel animado) -->
+        <div class="loader-ring mb-4"></div>
+        
+        <!-- Mensagem de status -->
+        <p class="text-xl font-semibold text-gray-200 animate-pulse">
+            Carregando Conteúdo...
+        </p>
+
+    </div>
+
+
+
+
+    
+<header>
+
+
+
+
+    <nav class="navbar">
+        <button class="hamburger" id="hamburger-menu" aria-label="Abrir Menu Lateral">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <a href="/indexprin.html" class="logo">᭙all 𝒞ine</a>
+        
+        </nav>
+</header>
+
+<nav class="side-menu" id="side-menu">
+    <a href="/perfil.html" class="nav-link">Meu Perfil</a>
+
+    <a href="/indexprin.html" class="nav-link">Inicio</a>
+    <a href="/index2.html" class="nav-link">🔍 Pesquisar  </a>
+    <a href="/favoritos.html" class="nav-link">Favoritos</a>
+    <a href="#config" class="nav-link">Series</a>
+    <a href="#mensagens" class="nav-link">Filmes</a>
+    <a href="#mensagens" class="nav-link">Animes</a>
+    <a href="#mensagens" class="nav-link">Doramas</a>
+    <a href="#sair" class="nav-link">Sair</a>
+</nav>
+
+
+<section>
+
+<div id="menu-overlay" class="menu-overlay" onclick="closeMenu()"></div>
+
+
+
+
+    <div class="player-container">
+        <iframe src="https://superflixapi.shop/serie/tt32559610" allowfullscreen></iframe>
+
+
+
+
+<div class="discriçao">
+<h1>Contagem Regressiva</h1>                                              
+
+
+<div class="content-detail">
+
+        <button 
+            id="favorite-button-S004" 
+            data-content-id="S004" 
+            onclick="toggleFavorite(this)"
+            class="favorite-button"
+        >
+            <span id="heart-icon-S004" class="heart-icon">🤍</span> 
+        </button>
+        
+       
+
+    </div>
+<div>
+<p class="discriçao2"><span class="indicaçao">A18</span> <span class="textleg"> * Leg | Dub </span> </p>
+<br>
+<h3>25 de Junho de 2025</h3>
+<p class="text">Um oficial da polícia de Los Angeles se junta a uma força-tarefa secreta para investigar um assassinato suspeito, mas descobre uma trama sinistra que exige que a equipe se una e salve milhões de pessoas na cidade.</p>
+
+
+</div>
+ </div>
+<div>
+
+        <h1 class="titulo2">Você também pode gostar</h1>
+
+        <div class="carrossel2">
+            <div class="item2"><img src="/assets/a_origem.jpg" alt=""></div>
+            <div class="item2"><img src="/assets/chefao.jpg" alt=""></div>
+            <div class="item2"><img src="/assets/therockie.jpg" alt=""></div>
+            <div class="item2"><img src="/assets/oprotetor.jpg" alt=""></div>
+            <div class="item2"><img src="/assets/premon.jpg" alt=""></div>
+        </div>
+    </div>
+</div>
+
+</section>
+
+
+
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: black;
+            color: white;
+            margin: 0;
+            padding: 0;
+            height: 190vh;
+            box-sizing: border-box;
+
+        }
+
+    /* Define a animação de rotação para o spinner */
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Estilo do anel (ring) que será animado */
+        .loader-ring {
+            /* Tamanho fixo, mas centralizado */
+            width: 80px;
+            height: 80px;
+            /* Borda sólida, a cor de baixo é mais fraca (30% de opacidade) */
+            border: 8px solid rgba(255, 255, 255, 0.3); 
+            /* A cor do topo é forte para dar o efeito de movimento */
+            border-top-color: #3b82f6; /* Azul vibrante */
+            border-radius: 50%;
+            /* Aplica a animação: 1 segundo, linear, infinito */
+            animation: spin 1s linear infinite;
+        }
+
+
+
+
+
+
+
+
+
+
+   .player-container {
+    position: absolute;
+    top: 50px;
+            width: 100%;
+            max-width: 900px;
+            margin: 20px auto;
+        }
+        iframe {
+            width: 100%;
+            height: 700px;
+            border: none;
+           
+        }
+        @media (max-width: 600px) {
+            iframe {
+                height: 365px;
+            }
+          
+        }
+          @media (min-width: 620px) and (max-width: 920px) {
+body{
+    margin: 0;
+}
+
+            iframe {
+                height: 365px;
+                width: 100%;
+            }
+
+        }
+   /* Estilo Básico do Header */
+.navbar {
+    display: flex;
+    /* Alinha o Hambúrguer (esquerda) e o Logo */
+    align-items: center; 
+   
+    padding: 10px 20px;
+    color: white;
+}
+
+.logo {
+    /* Mantenha o logo afastado do hambúrguer */
+    position: absolute;
+    right: 20px;
+    margin-left: 170px; 
+    font-size: 1.5em;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+
+}
+
+/* --- Estilo e Posição do Hambúrguer --- */
+.hamburger {
+    border: 0;
+    background: none;
+    cursor: pointer;
+    padding: 10px;
+    /* Move o ícone para a esquerda (se o header for Flex) */
+    order: -1; 
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: white;
+    transition: all 0.3s ease-in-out;
+}
+
+/* --- Estilo do Menu Lateral (Side-Drawer) --- */
+.side-menu {
+    position: fixed; /* Fixa o menu na tela */
+    top: 0;
+    left: 0;
+    z-index: 1000; /* Garante que fique acima de outros elementos */
+    height: 100%; /* Ocupa toda a altura da tela */
+    width: 250px; /* Largura do menu aberto */
+    background-color: black;
+    opacity: 0.86;
+    padding-top: 60px; /* Espaço para o topo da tela */
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5);
+    
+    /* CRÍTICO: ESCONDE o menu fora da tela */
+    transform: translateX(-100%); 
+    transition: transform 0.3s ease-in-out;
+    
+    /* Estilos de link */
+    display: flex;
+    flex-direction: column;
+}
+
+.side-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    border-bottom: 1px solid #444;
+    transition: background-color 0.2s;
+}
+
+.side-menu a:hover {
+    background-color: #444;
+}
+
+/* CLASSE JS: Ativada pelo JavaScript para MOVER o menu para dentro */
+.side-menu.active {
+    /* Move o menu 100% para dentro (da esquerda para a direita) */
+    transform: translateX(0); 
+}
+
+/* --- Estilo do Overlay (Fundo Escurecido) --- */
+.menu-overlay {
+    /* Esconde o overlay por padrão */
+    display: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 999; /* Fica entre o menu e o conteúdo */
+    cursor: pointer;
+}
+
+/* CLASSE JS: Ativada pelo JavaScript para MOSTRAR o overlay */
+.menu-overlay.active {
+    display: block; 
+}
+.discriçao{
+    position: absolute;
+    top: 370px;
+    width: 100%;
+    height: 350px;
+    border: 1px solid #111;
+
+}
+.discriçao2{
+      position: absolute;
+    top: 150px;
+    
+    left: 5px;
+
+
+}
+.discriçao h1{
+    font-size: 30px;
+    position: absolute;
+    top: 70px;
+    margin-top: 20px;
+    
+    
+    
+}
+.discriçao h3{
+    position: absolute;
+    margin-top: 10px;
+    top: 165px;
+    
+    
+}
+
+.indicaçao{
+    
+  
+    border: 2px solid #fff;
+    width: 40px;
+    font-weight: bold;
+    background-color: red;
+}
+.textleg{
+    color: rgba(255, 255, 255, 0.46) ;
+
+}
+.text{
+    position: absolute;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    top: 180px;
+    width: 90%;
+    height: 500px;
+    margin-top: 30px;
+    margin-left: 10px;
+    text-align: left;
+
+}
+
+
+        .carrossel2 {
+            position: relative;
+            top: 440px;
+            display: flex;
+            gap: 15px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            padding: 10px;
+            border-radius: 15px;
+            scroll-snap-type: x mandatory;
+            /* deixa travado no slide */
+        }
+
+        .carrossel2::-webkit-scrollbar {
+            height: 8px;
+        }
+
+        .titulo2 {
+            /*titulo carrossel "Destaques"*/
+            color: white;
+            position: absolute;
+            top: 750px;
+            font-size: 25px;
+        }
+
+        .item2 {
+            flex: 0 0 50%;
+            /* ocupa metade da tela → 2 por vez */
+            scroll-snap-align: start;
+            height: 300px;
+            width: 80%;
+        }
+
+        .item2 img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        
+            border-radius: 25px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            
+        }
+    </style>
+
+
+
+
+
+
+<script>
+
+document.addEventListener('DOMContentLoaded', () => {
+    const hamburger = document.getElementById('hamburger-menu');
+    const sideMenu = document.getElementById('side-menu');
+    const menuOverlay = document.getElementById('menu-overlay');
+
+    // Função para abrir o menu
+    function openMenu() {
+        sideMenu.classList.add('active');
+        menuOverlay.classList.add('active');
+        // Opcional: Impede o scroll no corpo quando o menu está aberto
+        document.body.style.overflow = 'hidden'; 
+    }
+
+    // Função para fechar o menu
+    function closeMenu() {
+        sideMenu.classList.remove('active');
+        menuOverlay.classList.remove('active');
+        // Opcional: Restaura o scroll do corpo
+        document.body.style.overflow = 'auto'; 
+    }
+
+    // 1. Abrir/Fechar ao clicar no ícone hambúrguer
+    hamburger.addEventListener('click', () => {
+        // Verifica se o menu está fechado para decidir se abre ou fecha
+        if (!sideMenu.classList.contains('active')) {
+            openMenu();
+        } else {
+            closeMenu();
+        }
+    });
+    
+    // 2. Fechar ao clicar no overlay de fundo
+    menuOverlay.addEventListener('click', closeMenu);
+
+    // 3. Fechar ao clicar em um link do menu (opcional)
+    document.querySelectorAll('.side-menu .nav-link').forEach(link => {
+        link.addEventListener('click', closeMenu);
+    });
+    
+    // 4. Fechar ao pressionar a tecla ESC
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && sideMenu.classList.contains('active')) {
+            closeMenu();
+        }
+    });
+});
+
+
+
+
+
+
+
+  document.addEventListener('DOMContentLoaded', () => {
+            const loaderOverlay = document.getElementById('loader-overlay');
+            const mainContent = document.getElementById('main-content');
+            
+            // Simula um tempo de carregamento de 3 segundos.
+            // Em um projeto real, substitua este setTimeout pela sua lógica de carregamento de dados (e.g., uma chamada de API).
+            const LOAD_TIME_MS = 3000; 
+
+            setTimeout(() => {
+                // 1. Esconde o overlay do loader, aplicando uma transição de opacidade suave.
+                loaderOverlay.style.opacity = '0';
+
+                // 2. Após a transição (500ms), esconde totalmente o overlay e mostra o conteúdo principal.
+                setTimeout(() => {
+                    loaderOverlay.classList.add('hidden');
+                    mainContent.classList.remove('hidden');
+                    
+                    // (Opcional) Adiciona uma animação para o conteúdo principal aparecer suavemente
+                    mainContent.style.opacity = '1';
+                    mainContent.style.transition = 'opacity 0.5s ease-in-out';
+                }, 500); 
+
+            }, LOAD_TIME_MS);
+        });
+
+
+
+
+
+
+
+
+
+</script>
+
+ <script src="../data.js"></script>
+    <script src="../favorite_logic.js"></script>
+
+
+</body>
+
+</html>
